@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-01",
+  "offertePerFile": {
+    "PO_Offerte_D_MLIBERO_20261201.xml": 41,
+    "PO_Offerte_E_MLIBERO_20261201.xml": 3294,
+    "PO_Offerte_G_MLIBERO_20261201.xml": 2656
+  },
+  "anomaliePerTipo": {
+    "IDX_PREZZO_ENERGIA: offerta variabile senza indice": 1
+  },
+  "esempi": [
+    {
+      "codiceOfferta": "027850DSVML00XXMYZEUSXDUALXWEB10",
+      "campo": "IDX_PREZZO_ENERGIA",
+      "valore": "",
+      "messaggio": "offerta variabile senza indice"
+    }
+  ],
+  "avvisi": []
+}
