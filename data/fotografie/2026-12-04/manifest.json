@@ -1,0 +1,48 @@
+{
+  "data": "2026-12-04",
+  "generataIl": "2026-12-04T08:20:07.989Z",
+  "versioneLettore": "0.1.0",
+  "fonte": "Portale Offerte (ARERA / Acquirente Unico) – sezione Open Data",
+  "licenza": "Dati open data del Portale Offerte, riuso libero con citazione della fonte \"Portale Offerte\"",
+  "file": [
+    {
+      "nome": "PO_Offerte_D_MLIBERO_20261204.xml",
+      "sha256": "04b359bd252bb098801c2d4cd9b73117279bc8ab9a1d2101da75afcf14e69e0a",
+      "byte": 148820
+    },
+    {
+      "nome": "PO_Offerte_E_MLIBERO_20261204.xml",
+      "sha256": "28152a2b837b31793f10b06eb75c3a713f725e0a714c4332d20713db3bd36a67",
+      "byte": 19716699
+    },
+    {
+      "nome": "PO_Offerte_G_MLIBERO_20261204.xml",
+      "sha256": "fd5c81d8099ccd394b4b203ad25ef46e44c1fe3a8c96abd64e0fb913ea0e2bee",
+      "byte": 14052150
+    },
+    {
+      "nome": "PO_Parametri_Mercato_Libero_E_20261204.csv",
+      "sha256": "801bb798d551656be3e7e9db45431d81fc0bb5df147dfb4f94b722e577e639d0",
+      "byte": 9912
+    },
+    {
+      "nome": "PO_Parametri_Mercato_Libero_G_20261204.csv",
+      "sha256": "961f3013002f5dd0a06432d2cd868255e2d423aeda6baa1239190c8af1c3c643",
+      "byte": 6643
+    }
+  ],
+  "conteggi": {
+    "offerte": 6138,
+    "venditori": 367,
+    "luce": 3413,
+    "gas": 2687,
+    "dual": 38,
+    "domestiche": 3408,
+    "fisse": 1077,
+    "variabili": 5061,
+    "conPenaleRecesso": 188,
+    "domesticheLuceFisseConPenale": 138,
+    "conCondizioniLimitanti": 1295,
+    "disponibiliOvunque": 5465
+  }
+}
